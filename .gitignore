@@ -1,0 +1,16 @@
+# Excel temporary and lock files
+~$*.xls*
+*.tmp
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Private financial data
+/private/
+/data/private/
+
+# Local credentials and environment variables
+.env
+.env.*
+!.env.example
